@@ -2,7 +2,7 @@
 
 > MBTI 已经过时，SBTI 来了。
 
-🔗 演示网站：**[SBTI.XXX](https://sbti.xxx)**
+🔗 演示网站：<a href="https://sbti.XXX" target="_blank"><strong>SBTI.XXX</strong></a>
 
 ---
 
